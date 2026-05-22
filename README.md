@@ -4,7 +4,7 @@ A mobile-first web app where users submit startup ideas, receive AI-powered
 multi-dimensional feedback, vote on others' ideas, and track top ideas on a leaderboard.
 
 ## Live Demo
-> Add your Vercel link here after deploying
+> (https://startup-evaluator-k16yp51zj-baaviths-projects.vercel.app)
 
 ## Features
 - Two-step idea submission with category and stage selection
